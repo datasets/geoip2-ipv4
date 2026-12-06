@@ -1,4 +1,5 @@
 {
+  "upkeep": {"mode": "living", "refresh": "weekly", "workflow": ".github/workflows/actions.yml"},
   "title": "IPv4 geolocation",
   "name": "geoip2-ipv4",
   "licenses": [
