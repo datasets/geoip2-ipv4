@@ -140,38 +140,11 @@
             "filter": "datum.rank <= 10"
           }
         ],
-        "layer": [
-          {
-            "mark": {
-              "type": "bar",
-              "color": "#111827"
-            }
-          },
-          {
-            "mark": {
-              "type": "text",
-              "align": "left",
-              "dx": 4,
-              "fontSize": 11,
-              "color": "#555"
-            },
-            "encoding": {
-              "text": {
-                "field": "addresses",
-                "type": "quantitative",
-                "format": ",.0f"
-              }
-            }
-          }
-        ],
         "encoding": {
           "y": {
             "field": "country_name",
             "type": "nominal",
-            "sort": {
-              "field": "rank",
-              "order": "ascending"
-            },
+            "sort": "-x",
             "axis": {
               "title": null
             }
@@ -198,6 +171,10 @@
               "title": "IPv4 addresses (millions)"
             }
           ]
+        },
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
         }
       }
     }
