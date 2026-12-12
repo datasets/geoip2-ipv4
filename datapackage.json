@@ -1,6 +1,11 @@
 {
-  "upkeep": {"mode": "living", "refresh": "weekly", "workflow": ".github/workflows/actions.yml"},
-  "title": "IPv4 geolocation",
+  "upkeep": {
+    "mode": "living",
+    "refresh": "weekly",
+    "workflow": ".github/workflows/actions.yml"
+  },
+  "title": "IPv4 addresses by country",
+  "description": "The United States holds about 1.5 billion of the 3.7 billion IPv4 addresses mapped here, two in five; China is next with about 350 million. Every IPv4 network with the country MaxMind's free GeoLite2 database places it in, refreshed weekly.",
   "name": "geoip2-ipv4",
   "licenses": [
     {
@@ -84,5 +89,117 @@
   "collection": "reference-data",
   "has_solutions": [
     "global-country-region-reference-data"
+  ],
+  "views": [
+    {
+      "name": "addresses-by-country",
+      "title": "Two in five IPv4 addresses are in the United States",
+      "description": "IPv4 addresses in each country's networks, in millions, for the ten countries with the most.",
+      "resources": [
+        "geoip2-ipv4"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 300,
+        "transform": [
+          {
+            "filter": "datum.country_name != null && datum.country_name != ''"
+          },
+          {
+            "calculate": "pow(2, 32 - toNumber(split(datum.network, '/')[1])) / 1e6",
+            "as": "millions"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "sum",
+                "field": "millions",
+                "as": "addresses"
+              }
+            ],
+            "groupby": [
+              "country_name"
+            ]
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "addresses",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rank <= 10"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#111827"
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "fontSize": 11,
+              "color": "#555"
+            },
+            "encoding": {
+              "text": {
+                "field": "addresses",
+                "type": "quantitative",
+                "format": ",.0f"
+              }
+            }
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "country_name",
+            "type": "nominal",
+            "sort": {
+              "field": "addresses",
+              "order": "descending"
+            },
+            "axis": {
+              "title": null
+            }
+          },
+          "x": {
+            "field": "addresses",
+            "type": "quantitative",
+            "axis": {
+              "title": "IPv4 addresses (millions)",
+              "format": ",d",
+              "tickCount": 5
+            }
+          },
+          "tooltip": [
+            {
+              "field": "country_name",
+              "type": "nominal",
+              "title": "Country"
+            },
+            {
+              "field": "addresses",
+              "type": "quantitative",
+              "format": ",.0f",
+              "title": "IPv4 addresses (millions)"
+            }
+          ]
+        }
+      }
+    }
   ]
 }
