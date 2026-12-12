@@ -169,8 +169,8 @@
             "field": "country_name",
             "type": "nominal",
             "sort": {
-              "field": "addresses",
-              "order": "descending"
+              "field": "rank",
+              "order": "ascending"
             },
             "axis": {
               "title": null
