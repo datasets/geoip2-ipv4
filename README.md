@@ -25,9 +25,9 @@ Column definitions and types are in `datapackage.json`.
 
 * The codes `NA` are real values: `continent_code` `NA` is North America and `country_iso_code` `NA` is Namibia. Many tools read the text `NA` as "missing". Read the file as text and keep empty cells empty: `pd.read_csv("data/geoip2-ipv4.csv", dtype=str, keep_default_na=False)`.
 * The location is the country, not a city or a street. MaxMind says IP geolocation is inherently imprecise, and its terms forbid using GeoLite data to identify a household, an individual or a street address.
-* A few networks have only a continent: their `geoname_id` is the continent's id and the two country columns are empty.
+* Every network in the copy of 20 December 2026 has a country. If MaxMind gives only a continent, `geoname_id` is the continent's id and the two country columns are empty.
 * Where MaxMind gives a network no location of its own, the country where the network is registered is used. That country can differ from the country where the addresses are used.
-* A network with neither has empty location columns.
+* A network with neither would have empty location columns; the copy of 20 December 2026 has none.
 * `is_anonymous_proxy` and `is_satellite_provider` are 0 in every row of the data we checked. Do not use them to find proxies or satellite networks.
 * IPv4 only. There is no IPv6.
 
