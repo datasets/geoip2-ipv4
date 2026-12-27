@@ -84,6 +84,34 @@
           }
         ]
       }
+    },
+    {
+      "name": "addresses-by-country",
+      "path": "data/addresses-by-country.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_iso_code",
+            "type": "string",
+            "description": "Two-letter ISO 3166-1 country code. NA is Namibia."
+          },
+          {
+            "name": "country_name",
+            "type": "string",
+            "description": "Country name in English, as MaxMind gives it."
+          },
+          {
+            "name": "addresses",
+            "type": "integer",
+            "description": "Number of IPv4 addresses in the networks placed in this country."
+          }
+        ],
+        "primaryKey": [
+          "country_iso_code"
+        ]
+      }
     }
   ],
   "collection": "reference-data",
@@ -96,7 +124,7 @@
       "title": "Two in five IPv4 addresses are in the United States",
       "description": "IPv4 addresses in each country's networks, in millions, for the ten countries with the most.",
       "resources": [
-        "geoip2-ipv4"
+        "addresses-by-country"
       ],
       "specType": "vega-lite",
       "spec": {
@@ -104,23 +132,8 @@
         "height": 300,
         "transform": [
           {
-            "filter": "datum.country_name != null && datum.country_name != ''"
-          },
-          {
-            "calculate": "pow(2, 32 - toNumber(split(datum.network, '/')[1])) / 1e6",
+            "calculate": "toNumber(datum.addresses) / 1e6",
             "as": "millions"
-          },
-          {
-            "aggregate": [
-              {
-                "op": "sum",
-                "field": "millions",
-                "as": "addresses"
-              }
-            ],
-            "groupby": [
-              "country_name"
-            ]
           },
           {
             "window": [
@@ -131,7 +144,7 @@
             ],
             "sort": [
               {
-                "field": "addresses",
+                "field": "millions",
                 "order": "descending"
               }
             ]
@@ -150,32 +163,88 @@
             }
           },
           "x": {
-            "field": "addresses",
+            "field": "millions",
             "type": "quantitative",
+            "scale": {
+              "domainMin": 0,
+              "nice": true
+            },
             "axis": {
               "title": "IPv4 addresses (millions)",
               "format": ",d",
-              "tickCount": 5
+              "tickCount": 4
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.country_name == 'United States'",
+                  "value": "#f58518"
+                },
+                "value": "#111827"
+              },
+              "tooltip": [
+                {
+                  "field": "country_name",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "millions",
+                  "type": "quantitative",
+                  "format": ",.0f",
+                  "title": "IPv4 addresses (millions)"
+                }
+              ]
             }
           },
-          "tooltip": [
-            {
-              "field": "country_name",
-              "type": "nominal",
-              "title": "Country"
+          {
+            "transform": [
+              {
+                "filter": "datum.rank > 1"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "color": "#111827"
             },
-            {
-              "field": "addresses",
-              "type": "quantitative",
-              "format": ",.0f",
-              "title": "IPv4 addresses (millions)"
+            "encoding": {
+              "text": {
+                "field": "millions",
+                "type": "quantitative",
+                "format": ",.0f"
+              }
             }
-          ]
-        },
-        "mark": {
-          "type": "bar",
-          "color": "#111827"
-        }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.rank == 1"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -6,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "millions",
+                "type": "quantitative",
+                "format": ",.0f"
+              }
+            }
+          }
+        ]
       }
     }
   ]

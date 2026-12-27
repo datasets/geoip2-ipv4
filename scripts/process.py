@@ -14,6 +14,7 @@ password = os.getenv('MAXMIND_PASSWORD')
 
 zip_file_path = 'temp/GeoLite2-Country-CSV.zip'
 output_path = 'data/geoip2-ipv4.csv'
+country_path = 'data/addresses-by-country.csv'
 ipv4 = 'GeoLite2-Country-Blocks-IPv4.csv'
 location = 'GeoLite2-Country-Locations-en.csv'
 
@@ -57,6 +58,17 @@ def merge_data(ipv4_df, location_df):
     check(merged)
     merged.to_csv(output_path, index=False)
     print(f"{len(merged)} rows written to {output_path}")
+    count_addresses(merged)
+
+
+def count_addresses(networks):
+    """Total addresses per country: a /24 network holds 2 ** (32 - 24) of them. The page's chart reads this small file."""
+    df = networks[networks['country_name'] != ''][['country_iso_code', 'country_name', 'network']].copy()
+    df['addresses'] = 2 ** (32 - df['network'].str.split('/').str[1].astype(int))
+    totals = df.groupby(['country_iso_code', 'country_name'], as_index=False)['addresses'].sum()
+    totals = totals.sort_values(['addresses', 'country_iso_code'], ascending=[False, True])
+    totals.to_csv(country_path, index=False)
+    print(f"{len(totals)} rows written to {country_path}")
 
 
 def check(merged):

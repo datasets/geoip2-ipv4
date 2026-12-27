@@ -1,0 +1,251 @@
+country_iso_code,country_name,addresses
+US,United States,1514239292
+CN,China,345041865
+JP,Japan,200005315
+DE,Germany,136395872
+GB,United Kingdom,128215493
+KR,South Korea,116303661
+BR,Brazil,84211312
+FR,France,83553626
+CA,Canada,72325274
+IT,Italy,57317134
+NL,The Netherlands,54860731
+AU,Australia,53022344
+IN,India,49092107
+RU,Russia,45937187
+TW,Taiwan,37100212
+ES,Spain,35467316
+SE,Sweden,32177647
+MX,Mexico,30850389
+ZA,South Africa,29266080
+SG,Singapore,27076619
+CH,Switzerland,24823922
+EG,Egypt,24221772
+HK,Hong Kong,22800701
+ID,Indonesia,21324445
+PL,Poland,21197260
+AR,Argentina,19662049
+IE,Ireland,18172853
+CO,Colombia,17970341
+TR,Türkiye,17384035
+VN,Vietnam,16762663
+NO,Norway,16308998
+FI,Finland,15060204
+BE,Belgium,14674260
+DK,Denmark,12711021
+SA,Saudi Arabia,12518031
+MA,Morocco,12305901
+AT,Austria,11473284
+IR,Iran,10954354
+CL,Chile,10542857
+TH,Thailand,10052956
+UA,Ukraine,9410519
+IL,Israel,8849560
+CZ,Czechia,8754037
+MY,Malaysia,8143100
+TN,Tunisia,7882417
+VE,Venezuela,7718920
+RO,Romania,7498736
+NZ,New Zealand,7376267
+PT,Portugal,6897975
+PH,Philippines,6764633
+AE,United Arab Emirates,6590696
+KE,Kenya,6391692
+HU,Hungary,5962273
+GR,Greece,5931748
+PK,Pakistan,5864196
+DZ,Algeria,4779130
+BG,Bulgaria,4312997
+PE,Peru,3682159
+KZ,Kazakhstan,3584026
+SC,Seychelles,3523705
+NG,Nigeria,3280648
+LT,Lithuania,2928454
+EC,Ecuador,2896265
+SK,Slovakia,2792667
+SI,Slovenia,2648083
+UY,Uruguay,2493524
+MU,Mauritius,2469957
+HR,Croatia,2466270
+CR,Costa Rica,2375083
+RS,Serbia,2330705
+GH,Ghana,2220546
+BD,Bangladesh,2185583
+LV,Latvia,2114192
+DO,Dominican Republic,2086646
+KW,Kuwait,1926362
+SD,Sudan,1898010
+BY,Belarus,1888405
+PA,Panama,1867985
+CI,Ivory Coast,1712846
+ZM,Zambia,1661225
+EE,Estonia,1620319
+UG,Uganda,1467761
+LU,Luxembourg,1444714
+SY,Syria,1319029
+QA,Qatar,1318600
+AO,Angola,1305768
+GE,Georgia,1304306
+PY,Paraguay,1298533
+MD,Moldova,1260822
+BO,Bolivia,1215498
+PR,Puerto Rico,1193819
+TZ,Tanzania,1142479
+CY,Cyprus,1134320
+OM,Oman,1129014
+IS,Iceland,942644
+BH,Bahrain,919846
+PS,Palestine,851292
+IQ,Iraq,839110
+BA,Bosnia and Herzegovina,829993
+AZ,Azerbaijan,790425
+GT,Guatemala,712700
+MK,North Macedonia,709816
+SV,El Salvador,709380
+MT,Malta,677587
+JO,Jordan,666897
+RE,Réunion,649911
+AM,Armenia,621030
+NP,Nepal,606703
+CM,Cameroon,603713
+LK,Sri Lanka,591658
+MG,Madagascar,588547
+LB,Lebanon,587131
+MW,Malawi,560114
+TT,Trinidad and Tobago,549211
+KH,Cambodia,498268
+HN,Honduras,497827
+LY,Libya,487711
+MZ,Mozambique,477103
+NA,Namibia,467958
+NI,Nicaragua,441085
+UZ,Uzbekistan,419412
+SN,Senegal,417061
+BF,Burkina Faso,413503
+GA,Gabon,386551
+MO,Macao,378409
+ET,Ethiopia,375422
+TG,Togo,357622
+AL,Albania,346777
+RW,Rwanda,317952
+KG,Kyrgyzstan,297589
+JM,Jamaica,286036
+MM,Myanmar,279184
+GM,Gambia,277735
+VG,British Virgin Islands,265728
+GP,Guadeloupe,259776
+CU,Cuba,258533
+MQ,Martinique,258423
+YE,Yemen,240398
+ZW,Zimbabwe,240203
+GU,Guam,239122
+BN,Brunei,222294
+CD,Congo (DRC),221823
+ME,Montenegro,197534
+CW,Curaçao,194645
+MN,Mongolia,186566
+AF,Afghanistan,185793
+BW,Botswana,173802
+BS,Bahamas,167809
+JE,Jersey,166768
+XK,Kosovo,162640
+HT,Haiti,160227
+VI,U.S. Virgin Islands,159138
+BJ,Benin,157689
+FJ,Fiji,148446
+CG,Congo Republic,147653
+NC,New Caledonia,146116
+IM,Isle of Man,140651
+AG,Antigua and Barbuda,136576
+BB,Barbados,130237
+LS,Lesotho,127148
+BM,Bermuda,124806
+GF,French Guiana,122642
+BZ,Belize,122284
+KY,Cayman Islands,121087
+AW,Aruba,113723
+LI,Liechtenstein,107858
+GI,Gibraltar,103890
+LA,Laos,98902
+TJ,Tajikistan,98552
+MV,Maldives,97762
+ML,Mali,95716
+SL,Sierra Leone,91097
+SR,Suriname,87328
+YT,Mayotte,82053
+MC,Monaco,79602
+PF,French Polynesia,79115
+PG,Papua New Guinea,77089
+GY,Guyana,73223
+AD,Andorra,70917
+GG,Guernsey,70084
+CV,Cabo Verde,59365
+DJ,Djibouti,58846
+MR,Mauritania,58539
+SZ,Eswatini,58277
+NE,Niger,54501
+SO,Somalia,54226
+BT,Bhutan,54218
+FO,Faroe Islands,45727
+AX,Åland Islands,44946
+LR,Liberia,43989
+GN,Guinea,43635
+BI,Burundi,41947
+LC,Saint Lucia,40563
+SM,San Marino,40437
+KN,Saint Kitts and Nevis,38944
+SX,Sint Maarten,38333
+GL,Greenland,36759
+MH,Marshall Islands,31929
+GD,Grenada,31550
+SS,South Sudan,31201
+TL,Timor-Leste,30196
+BQ,"Bonaire, Sint Eustatius and Saba",29443
+TD,Chad,29193
+TM,Turkmenistan,26520
+VC,Saint Vincent and the Grenadines,24930
+MP,Northern Mariana Islands,22310
+WS,Samoa,21762
+GQ,Equatorial Guinea,21406
+DM,Dominica,21316
+AS,American Samoa,18357
+MF,Saint Martin,18139
+TC,Turks and Caicos Islands,17102
+VU,Vanuatu,16744
+SB,Solomon Islands,16023
+VA,Vatican City,15246
+AI,Anguilla,14465
+ST,São Tomé and Príncipe,13201
+TO,Tonga,12703
+NR,Nauru,10960
+FM,Federated States of Micronesia,10145
+KM,Comoros,10122
+CK,Cook Islands,9912
+TV,Tuvalu,9510
+CF,Central African Republic,8850
+GW,Guinea-Bissau,8628
+PW,Palau,8442
+PM,Saint Pierre and Miquelon,7115
+KI,Kiribati,6086
+ER,Eritrea,5553
+TK,Tokelau,4766
+FK,Falkland Islands,4485
+WF,Wallis and Futuna,4214
+BL,Saint Barthélemy,3813
+IO,British Indian Ocean Territory,3694
+MS,Montserrat,2563
+KP,North Korea,1800
+AQ,Antarctica,1717
+SH,St. Helena,1041
+NU,Niue,917
+NF,Norfolk Island,915
+UM,United States Minor Outlying Islands,548
+SJ,Svalbard and Jan Mayen,529
+PN,Pitcairn Islands,528
+GS,South Georgia and the South Sandwich Islands,524
+HM,Heard and McDonald Islands,523
+BV,Bouvet Island,268
+EH,Western Sahara,32
+CX,Christmas Island,25
+CC,Cocos (Keeling) Islands,24
+TF,French Southern Territories,11

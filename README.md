@@ -21,6 +21,8 @@ Column definitions and types are in `datapackage.json`.
 | `is_anonymous_proxy` | MaxMind's flag for an anonymous proxy: `1` or `0` |
 | `is_satellite_provider` | MaxMind's flag for a satellite provider that serves several countries: `1` or `0` |
 
+`data/addresses-by-country.csv` adds those networks up: one row per country, with its code, name and number of IPv4 addresses.
+
 ### Known limitations
 
 * The codes `NA` are real values: `continent_code` `NA` is North America and `country_iso_code` `NA` is Namibia. Many tools read the text `NA` as "missing". Read the file as text and keep empty cells empty: `pd.read_csv("data/geoip2-ipv4.csv", dtype=str, keep_default_na=False)`.
