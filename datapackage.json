@@ -5,7 +5,7 @@
     "workflow": ".github/workflows/actions.yml"
   },
   "title": "IPv4 addresses by country",
-  "description": "The United States holds about 1.5 billion of the 3.7 billion IPv4 addresses mapped here, two in five; China is next with about 350 million. Every IPv4 network with the country MaxMind's free GeoLite2 database places it in, refreshed weekly.",
+  "description": "In December 2026 India had fewer IPv4 addresses than Italy: 49 million against 57 million. The United States holds about 1.5 billion of the 3.7 billion IPv4 addresses mapped here, two in five; China is next with about 350 million. Every IPv4 network with the country MaxMind's free GeoLite2 database places it in, refreshed weekly.",
   "name": "geoip2-ipv4",
   "licenses": [
     {

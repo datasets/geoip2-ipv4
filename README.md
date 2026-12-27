@@ -2,7 +2,7 @@
 
 # IPv4 geolocation
 
-IPv4 networks in CIDR notation with the country and continent that MaxMind's GeoLite2 Country database assigns to each. The location is at country level only.
+In December 2026 India had fewer IPv4 addresses than Italy: 49 million against 57 million. IPv4 networks in CIDR notation with the country and continent that MaxMind's GeoLite2 Country database assigns to each. The location is at country level only.
 
 Column definitions and types are in `datapackage.json`.
 
