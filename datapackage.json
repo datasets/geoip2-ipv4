@@ -36,7 +36,7 @@
   ],
   "resources": [
     {
-      "name": "geoip2-ipv4",
+      "name": "networks",
       "path": "data/geoip2-ipv4.csv",
       "format": "csv",
       "mediatype": "text/csv",
