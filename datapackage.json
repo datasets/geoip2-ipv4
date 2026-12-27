@@ -157,7 +157,11 @@
           "y": {
             "field": "country_name",
             "type": "nominal",
-            "sort": "-x",
+            "sort": {
+              "field": "rank",
+              "op": "min",
+              "order": "ascending"
+            },
             "axis": {
               "title": null
             }
